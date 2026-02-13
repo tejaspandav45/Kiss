@@ -113,14 +113,14 @@ export default function RoyalKissCinema() {
         <div onClick={startFilm} className="absolute inset-0 z-[100] flex flex-col items-center justify-center cursor-pointer">
           <div className="w-px h-32 bg-gradient-to-b from-transparent via-[#c5a059]/40 to-transparent mb-8" />
           <p className="text-[#fffef2] tracking-[1.2em] text-[10px] uppercase font-light animate-pulse text-center">Commence The Royal Tribute</p>
-          <p className="mt-4 text-[8px] tracking-[0.4em] text-white/20 uppercase italic">Pal Pal Dil Ke Paas • 1990 Archive</p>
+          {/* <p className="mt-4 text-[8px] tracking-[0.4em] text-white/20 uppercase italic">Pal Pal Dil Ke Paas • 1990 Archive</p> */}
         </div>
       )}
 
       {scene === 1 && (
         <div className="scene-1 absolute inset-0 flex flex-col items-center justify-center z-20 px-10 text-center">
           <p className="prologue-msg opacity-0 translate-y-10 serif-royal italic text-3xl text-[#c5a059]/80 mb-8 leading-relaxed">
-            "Pal pal dil ke paas, tum rehti ho..."
+            "The Song that you will like the most....."
           </p>
           <p className="prologue-msg opacity-0 translate-y-10 serif-royal text-4xl text-[#fffef2]">
             You are the poetry that my soul finally learned to recite.
